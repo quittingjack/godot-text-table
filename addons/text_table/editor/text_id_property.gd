@@ -20,6 +20,7 @@ func _init() -> void:
 	_editor.scroll_fit_content_height = true
 	_editor.custom_minimum_size.y = 32
 	_editor.focus_exited.connect(_commit)
+	_editor.gui_input.connect(_on_editor_gui_input)
 	box.add_child(_id_label)
 	box.add_child(_editor)
 	add_child(box)
@@ -41,9 +42,11 @@ func _update_property() -> void:
 	_updating = false
 
 
-func _gui_input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and event.keycode == KEY_ENTER and event.ctrl_pressed:
+func _on_editor_gui_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.ctrl_pressed \
+			and (event.keycode == KEY_ENTER or event.keycode == KEY_KP_ENTER):
 		_commit()
+		_editor.accept_event()
 
 
 func _commit() -> void:

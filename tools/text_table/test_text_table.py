@@ -361,8 +361,8 @@ class LocaleToolTests(SandboxBase):
         self.assertEqual(locale_tool.main(["prune", "de", "--config", str(cfg_file)]), 0)
         self.assertNotIn("ui.deleted.row", table_io.read_locale("de", self.cfg))
 
-        # Review output
-        review_out = self.tmp / "review_de.md"
+        # Review output (auto-creates missing parent directory)
+        review_out = self.tmp / "nested_review" / "review_de.md"
         self.assertEqual(locale_tool.main(["review", "de", "--out", str(review_out), "--config", str(cfg_file)]), 0)
         self.assertIn("Eisenschwert", review_out.read_text(encoding="utf-8"))
 

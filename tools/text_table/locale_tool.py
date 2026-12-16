@@ -357,7 +357,9 @@ def cmd_review(args: argparse.Namespace, cfg: TextTableConfig) -> int:
 
     output = "\n".join(lines) + "\n"
     if args.out:
-        pathlib.Path(args.out).write_text(output, encoding="utf-8", newline="\n")
+        out_path = pathlib.Path(args.out)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(output, encoding="utf-8", newline="\n")
         print(f"Wrote {args.out} ({len(lines)} lines)")
     else:
         print(output)
