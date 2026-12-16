@@ -1,0 +1,4 @@
+id,en,es,fr,note
+npc.blacksmith.name,Master Rowan,Maestro Rowan,Maître Rowan,Formal character name
+npc.blacksmith.role,Forge,Forja,Forge,Workplace noun referenced in dialogue
+npc.blacksmith.speaker,Rowan,Rowan,Rowan,Short dialogue speaker label

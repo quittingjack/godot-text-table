@@ -1,0 +1,20 @@
+# Godot 4+ caches
+.godot/
+
+# Generated XLSX editing workbooks (CSVs in localization/text/ are the source of truth)
+tools/text_table/text_table.xlsx
+*.xlsx
+~$*.xlsx
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary translation export sheets
+tmp/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db

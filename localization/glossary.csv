@@ -1,0 +1,4 @@
+term,category,definition,avoid,allow,es,fr,note
+Credits,Mechanic,Standard currency earned from quests and trade.,Gold;Coins,,Créditos,Crédits,Always capitalize in UI labels.
+Workbench,Place,Station where players craft gear and potions.,Craft Table;Crafting Bench,,Mesa de trabajo,Établi,Use singular form in tooltips.
+Stamina,Mechanic,Resource spent when sprinting or swinging heavy weapons.,Energy,Energy Drink,Resistencia,Endurance,Energy Drink is an allowed item name.

@@ -1,0 +1,4 @@
+id,en,es,fr,note
+dialogue.blacksmith.greeting.1,"Welcome to my {npc.blacksmith.role}, traveler! Looking for a sturdy {item.iron_sword.name}?","¡Bienvenido a mi {npc.blacksmith.role}, viajero! ¿Buscas una buena {item.iron_sword.name}?","Bienvenue dans ma {npc.blacksmith.role}, voyageur ! Vous cherchez une solide {item.iron_sword.name} ?",Opening blacksmith greeting
+dialogue.blacksmith.greeting.2,Show me what you can craft.,Muéstrame qué puedes forjar.,Montrez-moi ce que vous pouvez fabriquer.,Player dialogue option
+dialogue.blacksmith.greeting.3,"Just passing by, thanks.","Solo pasaba por aquí, gracias.","Je ne fais que passer, merci.",Player dialogue option

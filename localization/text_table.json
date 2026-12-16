@@ -1,0 +1,37 @@
+{
+  "text_dir": "localization/text",
+  "locales_dir": "localization/text/locales",
+  "glossary_path": "localization/glossary.csv",
+  "workbook_path": "tools/text_table/text_table.xlsx",
+  "dialogue_dir": "demo/dialogue",
+  "source_locale": "en",
+  "inline_locales": ["en", "es", "fr"],
+  "extra_locales": ["de", "pt_BR"],
+  "extra_fallback_locale": "en",
+  "locale_labels": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "pt_BR": "Português (Brasil)"
+  },
+  "categories": {
+    "ui": "UI",
+    "item": "Items",
+    "npc": "Characters",
+    "dialogue": "Dialogue",
+    "feedback": "Feedback"
+  },
+  "prefix_category": {
+    "ui": "ui",
+    "item": "item",
+    "npc": "npc",
+    "dialogue": "dialogue",
+    "feedback": "feedback"
+  },
+  "reference_categories": ["item", "npc"],
+  "glossary_categories": ["Place", "Mechanic", "Concept", ""],
+  "glossary_skip_prefixes": ["dialogue."],
+  "excluded_prefixes": [],
+  "excluded_ids": ["ui.demo.fallback_demo"]
+}

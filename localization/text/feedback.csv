@@ -1,0 +1,4 @@
+id,en,es,fr,note
+feedback.craft_success,<player> crafted <count> x <item> at the Workbench!,¡<player> forjó <count> x <item> en la mesa de trabajo!,<player> a fabriqué <count> x <item> sur l'établi !,player: hero name; count: integer; item: localized item name
+feedback.insufficient_credits,You need <amount> more Credits to buy {item.oak_shield.name}.,Necesitas <amount> Créditos más para comprar {item.oak_shield.name}.,Il vous manque <amount> Crédits pour acheter {item.oak_shield.name}.,amount: missing currency integer
+feedback.interact_hint,"Press [<key_interact>] to talk to <npc>, or [<key_open_inventory>] to check your {item.iron_sword.name}.","Pulsa [<key_interact>] para hablar con <npc>, o [<key_open_inventory>] para ver tu {item.iron_sword.name}.","Appuyez sur [<key_interact>] pour parler à <npc>, ou sur [<key_open_inventory>] pour vérifier votre {item.iron_sword.name}.",npc: speaker name; key_interact and key_open_inventory auto-resolve from InputMap

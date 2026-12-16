@@ -1,0 +1,93 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/text_table/editor/panel.gd" id="1"]
+
+[node name="TextTable" type="VBoxContainer"]
+custom_minimum_size = Vector2(720, 260)
+script = ExtResource("1")
+
+[node name="Info" type="Label" parent="."]
+layout_mode = 2
+text = "Edit yellow columns in Excel/LibreOffice, save, then click Apply XLSX to write validated changes back to localization/text/*.csv."
+autowrap_mode = 2
+
+[node name="Paths" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+
+[node name="WorkbookLabel" type="Label" parent="Paths"]
+layout_mode = 2
+text = "Workbook"
+
+[node name="Workbook" type="LineEdit" parent="Paths"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "res://tools/text_table/text_table.xlsx"
+
+[node name="Open" type="Button" parent="Paths"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Open XLSX"
+tooltip_text = "Open the exported workbook in your default spreadsheet application."
+
+[node name="PythonLabel" type="Label" parent="Paths"]
+layout_mode = 2
+text = "Python"
+
+[node name="Python" type="LineEdit" parent="Paths"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Optional: leave blank to auto-detect Python 3 (zero pip packages needed)"
+
+[node name="Spacer" type="Control" parent="Paths"]
+layout_mode = 2
+
+[node name="Actions" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Export" type="Button" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Export XLSX"
+tooltip_text = "Export all CSV tables and glossary into a styled XLSX workbook."
+
+[node name="Check" type="Button" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Check Changes"
+tooltip_text = "Preview pending edits, conflicts, and validation errors without modifying CSV files."
+
+[node name="Apply" type="Button" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Apply XLSX"
+tooltip_text = "Validate and write workbook edits back to CSV files using 3-way merge."
+
+[node name="Validate" type="Button" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Validate CSVs"
+tooltip_text = "Validate all CSV tables and glossary directly on disk (no XLSX required)."
+
+[node name="Reload" type="Button" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Reload CSVs"
+tooltip_text = "Reload CSV files from disk into Godot Editor memory (useful after external or AI-agent edits)."
+
+[node name="Watch" type="CheckBox" parent="Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Auto-apply on save"
+tooltip_text = "Watch the XLSX file and automatically apply changes 1 second after saving."
+
+[node name="Result" type="TextEdit" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 130)
+layout_mode = 2
+size_flags_vertical = 3
+editable = false
+wrap_mode = 1
+text = "First time here? Click \"Export XLSX\", then \"Open XLSX\" to edit strings in Excel or LibreOffice."

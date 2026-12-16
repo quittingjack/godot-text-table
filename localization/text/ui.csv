@@ -1,0 +1,15 @@
+id,en,es,fr,note
+ui.demo.action_craft,Craft Item,Forjar objeto,Fabriquer,[max_width=24] Primary button
+ui.demo.action_inspect,Inspect Workbench,Inspeccionar mesa,Inspecter l'établi,[max_width=28] Secondary button
+ui.demo.action_reload,Reload CSVs,Recargar CSV,Recharger CSV,Reloads CSV files from disk at runtime
+ui.demo.dialogue_heading,Dialogue Mirror & Cross-References,Diálogo sincronizado y referencias,Dialogue synchronisé et références,Card heading
+ui.demo.fallback_demo,Untranslated notice: bring the {item.iron_sword.name} to {npc.blacksmith.name}.,,,Intentionally untranslated to demonstrate whole-sentence fallback to source locale
+ui.demo.interpolation_heading,Runtime <slot> & <key_*> Interpolation,Interpolación de <slot> y <key_*>,Interpolation <slot> et <key_*>,Card heading
+ui.demo.label_item,Item,Objeto,Objet,Input label
+ui.demo.label_language,Language,Idioma,Langue,Header selector label
+ui.demo.label_player,Player Name,Nombre del jugador,Nom du joueur,Input label
+ui.demo.label_quantity,Quantity,Cantidad,Quantité,Input label
+ui.demo.reference_heading,Resolved {id} References & Fallback,Referencias {id} y respaldo,Références {id} et secours,Card heading
+ui.demo.static_heading,Auto-Translated Scene Controls,Controles traducidos automáticamente,Contrôles traduits automatiquement,Card heading
+ui.demo.subtitle,"CSV-first localization with {id} references, <slot> interpolation, and XLSX round-trip editing.","Localización basada en CSV con referencias {id}, interpolación <slot> y edición en XLSX.","Localisation CSV avec références {id}, interpolation <slot> et édition XLSX.",Demo subtitle
+ui.demo.title,Godot Text Table Demo,Demo de Godot Text Table,Démo Godot Text Table,Main window heading

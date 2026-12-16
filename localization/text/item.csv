@@ -1,0 +1,7 @@
+id,en,es,fr,note
+item.healing_potion.description,Restores health and Stamina during long journeys.,Restaura salud y resistencia en viajes largos.,Restaure la santé et l'endurance lors des longs voyages.,Shown in inventory tooltip
+item.healing_potion.name,Healing Potion,Poción curativa,Potion de soin,Singular noun
+item.iron_sword.description,A balanced blade forged by {npc.blacksmith.name}.,Una hoja equilibrada forjada por {npc.blacksmith.name}.,Une lame équilibrée forgée par {npc.blacksmith.name}.,Demonstrates {id} reference inside item description
+item.iron_sword.name,Iron Sword,Espada de hierro,Épée de fer,Singular noun
+item.oak_shield.description,Sturdy wooden shield crafted at the Workbench.,Escudo de madera resistente hecho en la mesa de trabajo.,Bouclier en bois robuste fabriqué sur l'établi.,Shown in inventory tooltip
+item.oak_shield.name,Oak Shield,Escudo de roble,Bouclier de chêne,Singular noun

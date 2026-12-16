@@ -1,0 +1,29 @@
+id,source,text
+dialogue.blacksmith.greeting.1,"Welcome to my {npc.blacksmith.role}, traveler! Looking for a sturdy {item.iron_sword.name}?","Willkommen in meiner {npc.blacksmith.role}, Reisender! Suchst du ein robustes {item.iron_sword.name}?"
+dialogue.blacksmith.greeting.2,Show me what you can craft.,Zeig mir was du schmieden kannst.
+dialogue.blacksmith.greeting.3,"Just passing by, thanks.","Ich schaue mich nur um, danke."
+feedback.craft_success,<player> crafted <count> x <item> at the Workbench!,<player> hat <count> x <item> an der Werkbank hergestellt!
+feedback.insufficient_credits,You need <amount> more Credits to buy {item.oak_shield.name}.,Du brauchst noch <amount> Credits für {item.oak_shield.name}.
+feedback.interact_hint,"Press [<key_interact>] to talk to <npc>, or [<key_open_inventory>] to check your {item.iron_sword.name}.","Drücke [<key_interact>] um mit <npc> zu sprechen, oder [<key_open_inventory>] für dein {item.iron_sword.name}."
+item.healing_potion.description,Restores health and Stamina during long journeys.,Stellt Gesundheit und Ausdauer auf langen Reisen wieder her.
+item.healing_potion.name,Healing Potion,Heiltrank
+item.iron_sword.description,A balanced blade forged by {npc.blacksmith.name}.,Eine ausgewogene Klinge geschmiedet von {npc.blacksmith.name}.
+item.iron_sword.name,Iron Sword,Eisenschwert
+item.oak_shield.description,Sturdy wooden shield crafted at the Workbench.,Stabiler Holzschild von der Werkbank.
+item.oak_shield.name,Oak Shield,Eichenschild
+npc.blacksmith.name,Master Rowan,Meister Rowan
+npc.blacksmith.role,Forge,Schmiede
+npc.blacksmith.speaker,Rowan,Rowan
+ui.demo.action_craft,Craft Item,Herstellen
+ui.demo.action_inspect,Inspect Workbench,Werkbank prüfen
+ui.demo.action_reload,Reload CSVs,CSV neu laden
+ui.demo.dialogue_heading,Dialogue Mirror & Cross-References,Dialogspiegel & Querverweise
+ui.demo.interpolation_heading,Runtime <slot> & <key_*> Interpolation,Laufzeit <slot> & <key_*> Ersetzung
+ui.demo.label_item,Item,Gegenstand
+ui.demo.label_language,Language,Sprache
+ui.demo.label_player,Player Name,Spielername
+ui.demo.label_quantity,Quantity,Menge
+ui.demo.reference_heading,Resolved {id} References & Fallback,Aufgelöste {id} Verweise & Fallback
+ui.demo.static_heading,Auto-Translated Scene Controls,Automatisch übersetzte Steuerelemente
+ui.demo.subtitle,"CSV-first localization with {id} references, <slot> interpolation, and XLSX round-trip editing.","CSV-Lokalisierung mit {id}-Verweisen, <slot>-Interpolation und XLSX-Bearbeitung."
+ui.demo.title,Godot Text Table Demo,Godot Text Table Demo

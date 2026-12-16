@@ -1,0 +1,4 @@
+~ greeting
+npc.blacksmith.speaker: Welcome to my {npc.blacksmith.role}, traveler! Looking for a sturdy {item.iron_sword.name}? [ID:dialogue.blacksmith.greeting.1]
+- Show me what you can craft. [ID:dialogue.blacksmith.greeting.2] => END
+- Just passing by, thanks. [ID:dialogue.blacksmith.greeting.3] => END

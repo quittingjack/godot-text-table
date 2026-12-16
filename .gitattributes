@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.import text eol=lf
+*.dialogue text eol=lf
+*.gd text eol=lf
+*.py text eol=lf
+*.tscn text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+*.png binary
